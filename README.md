@@ -29,10 +29,11 @@ Son dönemde "hakkınızda icra takibi başlatıldı", "kargonuz teslim edilemed
 Projeyi kendi bilgisayarınızda çalıştırmak için:
 
 ```bash
-git clone [https://github.com/KULLANICI_ADIN/sahtemi.git](https://github.com/KULLANICI_ADIN/sahtemi.git)
+git clone https://github.com/Mertsc17/sahtemi.git
 cd sahtemi
 npm install
 npm run dev
+
 ```
 
 ## YASAL UYARI
